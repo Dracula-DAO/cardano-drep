@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "Vote: YES\n\nThis is a Treasury Withdrawal, \"Mesh SDK Maintenance 2026: the first year of yearly funding\" (gov_action1ddqf0puqav2lg3uxx2dnnj287hlnw93yvnkyj37ul764myfe4hrsq7exfux), submitted November 16, 2026 by the Mesh team — TW, Evgenii, Felix Weber, Jingles and Temasar — with voting closing December 20, 2026 at 21:44 UTC, end of epoch 674. Mesh requests 600,000 ADA for twelve months of maintenance on the open-source Mesh SDK, the most widely used TypeScript toolkit for building Cardano applications: 504,000 ADA for engineering and maintenance and 96,000 ADA for documentation, developer support and AI tooling, drawn at 50,000 ADA per month. That is roughly US$90,000 at the prevailing price near US$0.15, about US$120,000 at the US$0.20 reference used elsewhere in this budget cycle. Funds sit in a 3-of-4 multisignature wallet, are released quarterly against public performance reporting, and any unspent balance returns to the treasury. The proposal also sets a template for annual maintenance requests from 2027 onward, each requiring its own governance approval. No ADA burning is involved.\n\nThis is the kind of unglamorous foundational work Dracula DAO exists to fund. Mesh is a dependency, not a product: 889 GitHub projects declare it, and @meshsdk/core recorded 311,234 npm downloads from January to November 2026 against 127,746 in the same period of 2025, a 143.6% increase. The 2026 work the proposal reports — 58 merged pull requests, 12 resolved user-reported issues, protocol version 11 hard fork compatibility, transaction fee fixes, security hardening, on-chain governance support, CIP-113 programmable token support and local smart contract testing tooling — is the work that keeps hundreds of downstream applications from breaking at every hard fork. Mesh did that in 2026 without dedicated maintenance funding, on the back of earlier Project Catalyst grants, which is a verifiable multi-year delivery record rather than a promise. The ask is also proportionate to a fault: 600,000 ADA is approximately 2.4% of the 24,995,775 ADA the Cardano Foundation requested in the same voting window for a conference calendar, and the treasury's downside if this underdelivers is measured in tens of thousands of dollars, not millions. There is no bridge, no smart contract holding user funds, no token, no speculation and no marketing spend anywhere in it. The accountability terms — quarterly release against published reporting, with unspent ADA returning to the treasury — are better than most requests of this size bother to offer.\n\nDracula DAO has two structural objections and will state them plainly. First, 50,000 ADA per month covering five named team members and a contributor pool is a retainer, not a grant paid on completion of defined features. The quarterly gate asks whether a team reported work, not whether specific named deliverables were accepted; there are no enumerated features whose non-delivery forfeits a tranche. Second, and more seriously, the 3-of-4 multisignature is held by the recipients themselves. Every custody arrangement Dracula DAO has praised this year placed keys outside the implementation team — AURORA's five independent signers, Scalus and Bifrost's escrow with an independent oversight board — precisely so that the party being paid cannot release its own funds. Here the team self-custodies and self-reports, and the refund clause depends on that same team choosing to return what it did not spend. Dracula DAO also notes that this action explicitly establishes recurring annual funding for a single pre-selected maintainer, with no competitive bidding on any part of the work, and that \"the first year of yearly funding\" is language that builds an expectation of renewal. That each year requires a fresh governance action is the mitigation, and Dracula DAO will treat each as a fresh question rather than a formality.\n\nDracula DAO votes YES. Treasury funds should be grants paid on completion of well-defined features, with undelivered money returning to the treasury, and this proposal is a budget rather than a set of completion grants — Dracula DAO names that gap here as it has named it on every proposal of this shape. But the gap is not decisive at this price for this dependency. Mesh is already load-bearing infrastructure with a measurable install base and a shipped record against the hard fork that just enacted; the realistic alternative to funding its maintenance is unpaid maintenance, which is how toolchains quietly stop tracking protocol changes and take their dependents down with them. Dracula DAO takes an ultra long-term view, and a maintained SDK compounds for every team that builds on Cardano in the years ahead. Weighed against an ask of roughly US$90,000, quarterly reporting, and funds returned if unused, the structural imperfections are worth accepting.\n\nFor the 2027 submission, Dracula DAO asks for two changes and will weigh them heavily. Move the multisignature keys, or at least one of them, to signers independent of the Mesh team, so the refund clause is enforceable by someone other than the recipient. And publish the year's work as named deliverables — hard fork readiness, CIP support, release cadence, issue response targets — with each quarterly tranche released on acceptance of those deliverables rather than on submission of a report. Maintenance funding for critical tooling should be renewable. It should not become automatic."
+  },
+  "hashAlgorithm": "blake2b-256"
+}
