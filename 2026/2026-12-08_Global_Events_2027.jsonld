@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "Vote: NO\n\nThis is a Treasury Withdrawal, \"Cardano Global Events 2027: Treasury Withdrawal of 24,995,775 ada\" (gov_action18q2lm853dj8aavxlme2ksc85vq9amxqlzxnkkzlmdvcwm7d9a9rsq0uj9yz), submitted November 16, 2026 by the Cardano Foundation with EMURGO and Rare Network as delivery partners, with voting closing December 20, 2026. The Foundation requests 24,995,775 ADA — US$4,999,155 at the proposal's US$0.20 per ADA reference, nearer US$3.75 million at the prevailing price — to fund a single unified Cardano presence at twelve industry conferences between January and December 2027, including four hackathons and side events, booth infrastructure, sponsorships and speaking slots, and travel support for ecosystem builders. The itemized budget is US$1,989,000 for sponsorships and speaking slots, US$1,060,000 for booths and audiovisual infrastructure, US$702,000 for builder and staff travel, US$695,000 for side events and hackathons, US$233,100 in local partner fees, US$238,055 for taxes and audit, and US$82,000 for merchandise. No ADA burning is involved.\n\nDracula DAO credits the proposal's candor and its stewardship terms. The budget is itemized line by line rather than presented as a lump envelope, the Foundation absorbs roughly US$640,000 of its own staff time at no charge to the treasury, it takes no profit, unspent funds return to the treasury, and the program publishes results against pre-stated targets — 9,520 booth contacts, 137 builder presentations, 4,750 side-event registrations. Consolidating many small project booths into one shared Cardano presence is also genuinely cheaper than the alternative, and the travel line puts real money behind builders who could not otherwise afford a stage. The 2025–2026 predecessor program reports 219 collaborations initiated, 50 of them with government and regulatory bodies, and 1,169 developers engaged. This is competent event operations, honestly priced and honestly reported.\n\nIt is still conference marketing. Dracula DAO's standing position is that it will not support treasury funds being used for short-term marketing efforts absent compelling ecosystem benefit at low risk, and nearly every dollar here is a brand spend whose value expires with the event cycle that consumed it: sponsorship fees, booth hire, flights, merchandise. Nothing in the twelve-conference program compounds, returns revenue, or remains on-chain after December 2027, and the stated deliverables are impressions, contacts and registrations — attention metrics, not infrastructure. The price assumption compounds the problem. The ask was sized at US$0.20 per ADA against a market nearer US$0.15, so the treasury would hand over 24,995,775 ADA to buy a program the Foundation concedes it must then run at roughly US$1.2 million less than designed, which means either the scope quietly shrinks or the token count was set by the ambition rather than the reverse. Dracula DAO also notes what the proposal does not: the Cardano Foundation carries a balance sheet reported at approximately US$360 million. An organization holding reserves of that size asking the community treasury to fund its outreach calendar needs to explain why its own capital cannot, and this proposal does not attempt that explanation. Dracula DAO voted NO on the Rare Evo 2026 title sponsorship in June 2026 on precisely these grounds, and nothing about the scale or structure of this request distinguishes it — twelve events instead of one is more of the same spend, not a different kind.\n\nDracula DAO votes NO. Treasury funds should be grants paid on completion of well-defined features, with undelivered work returning its money to the treasury. This request is the opposite shape: a twelve-month operating program for a pre-selected administrator and its named delivery partners, disbursed as a single withdrawal with no milestone gating, no independent sign-off between tranches, and no competitive bidding on any of the roughly US$5 million of sponsorship, booth, logistics and travel procurement inside it. Returning unspent funds is a floor on waste, not a price paid for delivered work. Dracula DAO holds ADA in trust for the ultra long term, and a conference calendar is the least durable thing that money can buy.\n\nDracula DAO would engage differently with a narrower request. Fund the parts that reach builders directly — the hackathons and the builder travel stipends, roughly US$1.4 million of the ask — as reimbursements against delivered events and attested attendance, and let sponsorship and booth spend be carried by the entities whose brands it promotes, including the Foundation's own reserves. Dracula DAO would also support the Foundation publishing what the 2025–2026 program actually converted into: mainnet deployments, retained developers, sustained government relationships. Marketing that can demonstrate downstream ecosystem outcomes is a far easier conversation than marketing measured in booth contacts."
+  },
+  "hashAlgorithm": "blake2b-256"
+}
