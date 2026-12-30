@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "Vote: NO\n\nThis is a Treasury Withdrawal, \"Withdraw 3,120,000 ada for Republic Integration: Wallet, & Token Management\" (gov_action1kqzhzfzw6fmmxm9p3fdehllmslsf36qrvqx3n8483pw0crgl0umsq4zkrnt), submitted November 26, 2026 in epoch 670 with Intersect as administrator, expiring after epoch 677. Republic, a US private-markets investment platform whose subsidiaries hold broker-dealer, alternative trading system and transfer agent registrations, requests 3,120,000 ADA, valued at US$312,000 at the proposal's US$0.10 reference, to integrate Cardano into two of its products: Cardano Native Token support in the Republic Wallet, with a self-custodial Cardano wallet provisioned for each new user, and Cardano support in its Token Management Platform (operated through Upside) for holder management, cap tables and licensed transfer agent services. The budget is 600,000 ADA for \"team setup and labor\" at the start of the engagement, 1,230,000 ADA for the wallet milestone (6–8 weeks from enactment), 1,200,000 ADA for the token management milestone (8–12 weeks), and a 90,000 ADA Intersect administration fee, over a 12-month engagement. No ADA burning is involved.\n\nThe administration is sound, and Dracula DAO credits it. Funds go to Intersect's Treasury Reserve Smart Contract, delegated to auto-abstain, and move to a project-specific contract only under a sign-off scheme that requires Intersect administrators, three of six oversight entities (Sundae Labs, Cardano Foundation, Dquadrant, NMKR, Sundial and Eternl) and Intersect leadership. Delivery milestones carry third-party code review, testnet verification and recorded demonstrations. The proposal prices conservatively at US$0.10 per ADA and commits to return any surplus above the US dollar valuation to the treasury. The goal is also legitimate: a licensed US distribution channel for tokenized private securities is the kind of regulated real-world asset rail Cardano lacks, and Republic has not previously drawn on the treasury, Catalyst or related programs.\n\nThe problem is what the treasury would be buying. This is a payment to a private, for-profit company to add Cardano support to its own commercial products. That is business development, and the beneficiary of the integration is Republic's platform first and the Cardano ecosystem only if the integration attracts usage. The proposal commits no issuer to bring an offering to Cardano, sets no issuance, holder or volume targets, offers no co-funding from Republic, and returns no revenue to the treasury. The Cardano Foundation's published review cites 11 active Republic Note holders out of 7,590 over a 30-day period, and DRep reviews of Republic's existing integrations on Solana, Avalanche and Injective found little on-chain issuance or holder activity afterward. A chain integration with no committed demand is a listing, not adoption. The 600,000 ADA setup payment, 19.2% of the request, is released at the start of the engagement for unitemized labor before anything is delivered. The proposal also leaves unstated who maintains the integration after year one, and it does not address CIP-113 programmable compliance tokens, the standard a regulated securities issuer on Cardano would be expected to use. At roughly US$400,000 at current prices, this is also a multi-million-ADA drawdown while ADA trades well below the levels at which the treasury accrued it.\n\nDracula DAO votes NO. Our standing position is that treasury funds should not be used for venture capital or short-term marketing efforts unless there is a compelling benefit to the ecosystem and low risk. Paying an established commercial platform to support Cardano is closer to customer acquisition than to infrastructure, and the adoption risk is high and borne entirely by the treasury. Treasury funds should be grants paid on completion of well-defined features, not budgets for planned work. Milestone gating with independent sign-off comes closer to that than a lump sum, but it still leaves an up-front labor payment, a single pre-selected vendor, and no measure of success beyond the code shipping. A company that sees commercial value in Cardano's market should be prepared to fund at least part of the integration itself.\n\nDracula DAO would reconsider a resubmission that brings demand with it. That means at least one named issuer committed to a Cardano offering, Republic co-funding a meaningful share of the work, payment on delivered and verified functionality with no up-front setup tranche, CIP-113 support, a stated maintenance commitment, and adoption targets that a later tranche or revenue share can be tied to. If Republic's users and issuers come to Cardano, the integration will be worth far more than this request. The treasury should pay for that outcome, not for the attempt."
+  },
+  "hashAlgorithm": "blake2b-256"
+}
