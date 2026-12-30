@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "Vote: YES\n\nThis is a Treasury Withdrawal, \"Withdraw ₳2,317,500 for Mithril Protocol continuous development and maintenance\" (gov_action1pkdqx3znue3fhmys936p23ftm4j5yhglkvcedk76r5nt9zl6092sqvsveqr), submitted November 27, 2026 by Teragone Factory with Intersect as administrator, expiring after epoch 677. It funds one quarter, January to March 2027, of Mithril, Cardano's stake-based threshold multi-signature protocol. Mithril lets nodes, wallets, exchanges and light clients bootstrap and verify chain state in minutes without trusting a centralized provider. The request bridges the gap between Mithril's current treasury funding, which ends December 31, 2026, and a longer-term funding plan intended to start in April 2027. The 2,250,000 ADA delivery budget is split across six priced milestones: ledger state certification MVP (514,445 ADA), a Mithril signer Rust library published on crates.io (408,889), guided relay setup (303,333), guided aggregator setup (303,333), debt reduction and maintenance (303,333), and hosting of production and test aggregators, SNARK provers and fast-bootstrap artifacts, including Leios readiness (416,667). A 67,500 ADA Intersect fee brings the total to 2,317,500 ADA. No ADA burning is involved.\n\nThis is foundational protocol infrastructure, and it is already in production. SPOs run Mithril signers today, and exchanges, wallets and node operators rely on its certified snapshots to avoid hours of synchronization from genesis or dependence on hosted indexers. The milestones extend that base. Ledger state certification lets any client download and verify the ledger rather than trust whoever served it. A standalone Rust signer library lets new Rust-based node implementations produce Mithril signatures, which supports node diversity. Guided relay and aggregator setup reduces the operator burden on the SPOs who secure the protocol. The structure is close to what Dracula DAO asks for. Every milestone is itemized and priced. The third-party reviewer Dquadrant independently reviews key deliverables before each milestone is accepted. Funds sit in Intersect's Treasury Reserve Smart Contract, delegated to auto-abstain, and disbursement requires sign-off from three of six independent oversight entities. Unused funds return to the treasury. The request is deliberately limited to one quarter and commits the treasury to nothing beyond March 2027. Teragone Factory has worked on Mithril for about four years and received 3,810,423 ADA for the second half of 2026 through a treasury action enacted in epoch 646, so delivery starts without ramp-up and with a recent delivery record that DReps can check.\n\nDracula DAO has three concerns. First, the rate has risen. The prior action budgeted 3,699,440 ADA of delivery over six months, about 616,600 ADA per month, and this one budgets 2,250,000 ADA over three months, 750,000 ADA per month, an increase of 21.6%. A lower ADA price may explain the increase, but the proposal states no US dollar basis. Without one, DReps cannot tell whether the increase is price or scope, and the promise to return \"a fair share of any surplus from a rise in the ADA price\" cannot be measured. Second, 720,000 ADA, 32% of the delivery budget, goes to maintenance and hosting. Those are recurring operating costs, not completed features, and they are the part of this request that most resembles a team budget. Third, the request is described as bridge funding ahead of a longer-term plan the treasury has not yet seen, and gap-filling requests have a way of becoming permanent. Dracula DAO also notes that one pre-selected team receives all of the work. In this case that reflects the scarcity of engineers with Mithril's cryptographic expertise rather than an absence of alternatives that were considered.\n\nDracula DAO votes YES. Treasury funds should be grants paid on completion of well-defined features, not budgets for planned work. This proposal comes closer to that than most of what reaches the chain: itemized, independently reviewed milestones with unused funds returned. The maintenance and hosting lines remain budget rather than completion grants, and Dracula DAO names that gap here. Even so, Mithril is live protocol infrastructure that the network already depends on, the request is narrow in time and in amount, and a quarter of unfunded operations would risk dispersing a small specialist team. Rebuilding that team would cost far more than continuity. Dracula DAO takes an ultra long-term view, and trust-minimized state verification is the kind of foundational capability that view exists to protect.\n\nFor the longer-term plan due in April 2027, Dracula DAO asks for three things. Denominate the budget in US dollars at a stated reference price, with a defined formula for returning any surplus. Separate hosting, which is a measurable recurring service, from development, and pay development on accepted features. And publish adoption measures alongside delivery measures: signer stake participation, snapshot downloads, and integrations by wallets, exchanges and alternative node implementations. Continuity funding for critical infrastructure should be renewable. It should not become automatic."
+  },
+  "hashAlgorithm": "blake2b-256"
+}
